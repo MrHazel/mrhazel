@@ -1,16 +1,15 @@
-## Hi there 👋
+## 👋 Hey, I'm Russell
 
-<!--
-**MrHazel/mrhazel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Doing a Masters in Cyber Security in Australia. I build stuff in my spare time, mostly just for fun.
 
-Here are some ideas to get you started:
+### 🛠️ What I make
+🔒 Privacy & security · 🎮 Gaming tools · 🤖 Discord bots · 🧠 AI apps · 🪟 Windows utilities
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Languages
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-CE422B?style=flat&logo=rust&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+
+### 📦 Public
+**[Veil](https://mrhazel.github.io/veil-extension/)**: a privacy and ad-blocking browser extension. Everything else is private.
