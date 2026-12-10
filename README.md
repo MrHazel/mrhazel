@@ -3,7 +3,7 @@
 Doing a Masters in Cyber Security in Australia. I build stuff in my spare time, mostly just for fun.
 
 ### 🛠️ What I make
-🔒 Privacy & security · 🎮 Gaming tools · 🤖 Discord bots · 🧠 AI apps · 🪟 Windows utilities
+🔒 Privacy & security tools · 🎮 Gaming tools · 🤖 Discord bots · 🧠 AI apps · 🪟 Windows utilities
 
 ### 💻 Languages
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
