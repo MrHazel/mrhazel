@@ -31,7 +31,7 @@ Doing a Masters in Cyber Security in Australia. I build stuff in my spare time, 
 
 [Chrome Web Store](https://chromewebstore.google.com/detail/veil/aekkknmkgimooipndddamnblocieioka) · [Website](https://mrhazel.github.io/veil-extension/)
 
-<img width="49%" alt="The web, without ads: a blue silk veil sliding across a news page and its ads" src="images/veil-ads.webp"> <img width="49%" alt="Fake sites get caught: Veil warning that paypa1.com isn't paypal.com" src="images/veil-scams.webp">
+<img width="49%" alt="The web, without ads: a news page with ads and a cookie banner, and the same page clean with Veil" src="images/veil-ads.webp"> <img width="49%" alt="Fake sites get caught: Veil warning that paypa1.com isn't paypal.com" src="images/veil-scams.webp">
 
 ### 🔐 Private
 <table>
