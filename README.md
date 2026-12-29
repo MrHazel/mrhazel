@@ -25,13 +25,13 @@ Doing a Masters in Cyber Security in Australia. I build stuff in my spare time, 
 ![Three.js](https://img.shields.io/badge/Three.js-222222?style=flat&logo=threedotjs&logoColor=white)
 
 ### 📦 Public
-<a href="https://mrhazel.github.io/veil-extension/"><img width="100%" alt="Veil. Blocks ads, trackers and scam sites. A browser extension." src="images/veil-banner-dark.webp"></a>
+<a href="https://mrhazel.github.io/veil-extension/"><img width="100%" alt="Veil. No ads. No trackers. No fake sites." src="images/veil-banner-dark.webp"></a>
 
 **[Veil](https://mrhazel.github.io/veil-extension/)**: a free privacy and ad-blocking browser extension. It also warns you about fake look-alike sites and adds dark mode to any site.
 
 [Chrome Web Store](https://chromewebstore.google.com/detail/veil/aekkknmkgimooipndddamnblocieioka) · [Website](https://mrhazel.github.io/veil-extension/)
 
-<img width="49%" alt="A news page with its ads and cookie banner removed by Veil" src="images/veil-ads.webp"> <img width="49%" alt="Veil warning that paypa1.com, spelled with a number 1, isn't paypal.com" src="images/veil-scams.webp">
+<img width="49%" alt="The web, without ads: a blue silk veil sliding across a news page and its ads" src="images/veil-ads.webp"> <img width="49%" alt="Fake sites get caught: Veil warning that paypa1.com isn't paypal.com" src="images/veil-scams.webp">
 
 ### 🔐 Private
 <table>
